@@ -1,0 +1,1 @@
+![alt](https://upload.wikimedia.org/wikipedia/commons/9/99/Wiktionary-logo-en-v2.svg)
